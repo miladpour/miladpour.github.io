@@ -24,7 +24,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-<link rel="stylesheet" href="{{ '/assets/css/sarv-header.css' | relative_url }}">
+
 #### About Me
 
 I am a Ph.D. candidate in the Department of Electrical Engineering and Computer Science at the University of Michigan, fortunate to be advised by [Prof. Vladimir Dvorkin](https://web.eecs.umich.edu/~dvorkin/). I received my M.Sc. and B.Sc. degrees in Electrical Engineering from Tarbiat Modares University and Babol Noshirvani University of Technology, respectively.
